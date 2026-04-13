@@ -17,7 +17,7 @@ Issue templates, PR templates, repo structure, and agent instructions already co
 
 ## Example Codex Setup
 
-Create a cloud codex environment with the following setup:
+Create a cloud codex environment [here](https://chatgpt.com/codex/cloud/settings/environments) with the following setup:
 
 #### Preinstalled packages
 - Python: 3.12
